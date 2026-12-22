@@ -26,8 +26,8 @@ unit netpost01;
     because the server could have stored it already.
   - on_result is always called in the main thread.
 
-  HTTPS needs the OpenSSL libraries:
-    Windows : ssleay32.dll + libeay32.dll (or the 1.1 DLLs) near the program
+  HTTPS needs the OpenSSL 3 libraries:
+    Windows : libssl-3-x64.dll + libcrypto-3-x64.dll near the program
     Linux   : libssl / libcrypto of the distribution }
 
 interface
@@ -344,5 +344,28 @@ end;
 initialization
  add_openssl3;
 {$ENDIF}{$ENDIF}
+
+{$IFDEF WINDOWS}
+{ FPC 3.2.2 looks only for OpenSSL 1.0 (ssleay32/libeay32) and 1.1 on Windows.
+  Both have no security updates any more: only OpenSSL 3 is used. All the
+  names point to it, so that libssl and libcrypto of different versions are
+  never mixed. The libraries are loaded at the first HTTPS connection. }
+procedure use_openssl3;
+begin
+ {$IFDEF WIN64}
+ DLLSSLName:='libssl-3-x64.dll';
+ DLLUtilName:='libcrypto-3-x64.dll';
+ {$ELSE}
+ DLLSSLName:='libssl-3.dll';
+ DLLUtilName:='libcrypto-3.dll';
+ {$ENDIF}
+ DLLSSLName2:=DLLSSLName;
+ DLLSSLName3:=DLLSSLName;
+ DLLUtilName2:=DLLUtilName;
+end;
+
+initialization
+ use_openssl3;
+{$ENDIF}
 
 end.

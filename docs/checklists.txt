@@ -1,4 +1,4 @@
-HAM SKY TERM 2.0 - CHECKLISTS
+HAM SKY TERM 2.1 - CHECKLISTS
 
 A) LINUX BUILD AND TEST
  1. Copy the new files too: kissstream01.pas, netpost01.pas, amsatstatus01.pas,

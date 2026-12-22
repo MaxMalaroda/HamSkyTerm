@@ -3,7 +3,7 @@ object Form1: TForm1
   Height = 658
   Top = 180
   Width = 1039
-  Caption = 'HAM Sky Term v 2.0 beta 2'
+  Caption = 'HAM Sky Term v 2.1'
   ClientHeight = 658
   ClientWidth = 1039
   Icon.Data = {

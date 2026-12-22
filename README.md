@@ -55,10 +55,19 @@ The user manual is in [docs/HamSkyTerm_manual.pdf](docs/HamSkyTerm_manual.pdf)
 
 Sending to SatNOGS and AMSAT uses HTTPS:
 
-- **Windows:** put `libeay32.dll` and `ssleay32.dll` (OpenSSL) next to
-  `hamskyterm.exe`. You find them in the release zip.
+- **Windows:** put `libssl-3-x64.dll` and `libcrypto-3-x64.dll` (OpenSSL 3) next
+  to `hamskyterm.exe`. You find them in the release zip. The old OpenSSL 1.0
+  files (`libeay32.dll`, `ssleay32.dll`) are not used any more.
 - **Linux:** the OpenSSL libraries (`libssl`, `libcrypto`) must be installed; most
   distributions already have them.
+
+## Third-party software
+
+The Windows release includes the OpenSSL 3 libraries `libssl-3-x64.dll` and
+`libcrypto-3-x64.dll`, made by the [OpenSSL Project](https://www.openssl.org) and
+distributed under the Apache License 2.0. Their license is in
+`OPENSSL-LICENSE.txt` in the release zip; their source code is at
+<https://github.com/openssl/openssl>.
 
 ## License
 

@@ -40,7 +40,7 @@ const
 
    SETTINGS_FILE = 'hamskyterm.xml';
 
-   PROGRAM_AGENT = 'HamSkyTerm/1.3';
+   PROGRAM_AGENT = 'HamSkyTerm/2.1';
 
    MAX_TX_TEXT = 256;             // AX.25 information field
 
