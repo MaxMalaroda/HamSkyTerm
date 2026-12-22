@@ -1,0 +1,253 @@
+object Form_Amsat: TForm_Amsat
+  Left = 300
+  Height = 520
+  Top = 200
+  Width = 900
+  Caption = 'AMSAT status reports'
+  ClientHeight = 520
+  ClientWidth = 900
+  Constraints.MinHeight = 420
+  Constraints.MinWidth = 880
+  OnActivate = FormActivate
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnShow = FormShow
+  Position = poMainFormCenter
+  object sg_rep: TStringGrid
+    Left = 0
+    Height = 208
+    Top = 0
+    Width = 900
+    Align = alClient
+    ColCount = 8
+    FixedCols = 0
+    Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goColSizing, goRowSelect, goSmoothScroll]
+    RowCount = 1
+    TabOrder = 0
+    OnSelection = sg_repSelection
+    ColWidths = (
+      80
+      110
+      150
+      100
+      115
+      75
+      65
+      400
+    )
+    Cells = (
+      8
+      0
+      0
+      'STATUS'
+      1
+      0
+      'SATELLITE'
+      2
+      0
+      'AMSAT NAME'
+      3
+      0
+      'REPORT'
+      4
+      0
+      'TIME UTC'
+      5
+      0
+      'CALL'
+      6
+      0
+      'GRID'
+      7
+      0
+      'NOTE'
+    )
+  end
+  object Panel1: TPanel
+    Left = 0
+    Height = 176
+    Top = 208
+    Width = 900
+    Align = alBottom
+    BevelOuter = bvNone
+    ClientHeight = 176
+    ClientWidth = 900
+    TabOrder = 1
+    object l_mode: TLabel
+      Left = 8
+      Height = 15
+      Top = 6
+      Width = 40
+      Caption = 'AMSAT:'
+    end
+    object GroupBox1: TGroupBox
+      Left = 8
+      Height = 70
+      Top = 26
+      Width = 880
+      Caption = 'Selected report'
+      ClientHeight = 50
+      ClientWidth = 876
+      TabOrder = 0
+      object l_detail: TLabel
+        Left = 8
+        Height = 15
+        Top = 0
+        Width = 100
+        Caption = 'No report selected'
+      end
+      object Label4: TLabel
+        Left = 8
+        Height = 15
+        Top = 25
+        Width = 40
+        Caption = 'Report:'
+      end
+      object cb_type: TComboBox
+        Left = 72
+        Height = 23
+        Hint = 'Changes the type of a report not sent yet'
+        Top = 21
+        Width = 160
+        ItemHeight = 15
+        Items.Strings = (
+          'Heard'
+          'Telemetry Only'
+          'Not Heard'
+          'Crew Active'
+        )
+        OnSelect = cb_typeSelect
+        ParentShowHint = False
+        ShowHint = True
+        Style = csDropDownList
+        TabOrder = 0
+      end
+      object bt_sendrep: TButton
+        Left = 256
+        Height = 25
+        Hint = 'Sends this report to status.amsat.org'
+        Top = 20
+        Width = 100
+        Caption = 'SEND'
+        OnClick = bt_sendrepClick
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 1
+      end
+      object bt_discard: TButton
+        Left = 368
+        Height = 25
+        Hint = 'Deletes this report from the list, nothing is deleted on the AMSAT page'
+        Top = 20
+        Width = 100
+        Caption = 'DISCARD'
+        OnClick = bt_discardClick
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 2
+      end
+    end
+    object GroupBox2: TGroupBox
+      Left = 8
+      Height = 66
+      Top = 102
+      Width = 880
+      Caption = 'New report'
+      ClientHeight = 46
+      ClientWidth = 876
+      TabOrder = 1
+      object Label1: TLabel
+        Left = 8
+        Height = 15
+        Top = 13
+        Width = 50
+        Caption = 'Satellite:'
+      end
+      object cb_newsat: TComboBox
+        Left = 72
+        Height = 23
+        Top = 9
+        Width = 160
+        ItemHeight = 15
+        Style = csDropDownList
+        TabOrder = 0
+      end
+      object Label2: TLabel
+        Left = 256
+        Height = 15
+        Top = 13
+        Width = 40
+        Caption = 'Report:'
+      end
+      object cb_newtype: TComboBox
+        Left = 312
+        Height = 23
+        Top = 9
+        Width = 136
+        ItemHeight = 15
+        ItemIndex = 0
+        Items.Strings = (
+          'Heard'
+          'Telemetry Only'
+          'Not Heard'
+          'Crew Active'
+        )
+        Style = csDropDownList
+        TabOrder = 1
+        Text = 'Heard'
+      end
+      object Label3: TLabel
+        Left = 464
+        Height = 15
+        Top = 13
+        Width = 55
+        Caption = 'Time UTC:'
+      end
+      object e_newtime: TEdit
+        Left = 536
+        Height = 23
+        Hint = 'yyyy-mm-dd hh:mm'
+        Top = 9
+        Width = 130
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 2
+      end
+      object bt_now: TButton
+        Left = 674
+        Height = 25
+        Hint = 'Present UTC time'
+        Top = 8
+        Width = 60
+        Caption = 'NOW'
+        OnClick = bt_nowClick
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 3
+      end
+      object bt_addrep: TButton
+        Left = 752
+        Height = 25
+        Hint = 'Adds the report to the list, it does not send it'
+        Top = 8
+        Width = 100
+        Caption = 'ADD'
+        OnClick = bt_addrepClick
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 4
+      end
+    end
+  end
+  object Memo1: TMemo
+    Left = 0
+    Height = 136
+    Top = 384
+    Width = 900
+    Align = alBottom
+    ReadOnly = True
+    ScrollBars = ssAutoBoth
+    TabOrder = 2
+    WordWrap = False
+  end
+end

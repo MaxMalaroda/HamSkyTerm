@@ -1,0 +1,152 @@
+object Form_Via: TForm_Via
+  Left = 544
+  Height = 240
+  Top = 304
+  Width = 952
+  BorderStyle = bsSingle
+  Caption = 'SATELLITE LIST'
+  ClientHeight = 240
+  ClientWidth = 952
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object bt_save: TButton
+    Left = 392
+    Height = 25
+    Hint = 'Save the grid and returns'
+    Top = 208
+    Width = 75
+    Caption = 'SAVE'
+    ModalResult = 6
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 0
+    OnClick = bt_saveClick
+  end
+  object bt_ignore: TButton
+    Left = 296
+    Height = 25
+    Hint = 'Exit with no save'
+    Top = 208
+    Width = 75
+    Caption = 'IGNORE'
+    ModalResult = 5
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 1
+  end
+  object sg_via: TStringGrid
+    Left = 0
+    Height = 200
+    Top = 0
+    Width = 952
+    Align = alTop
+    ColCount = 6
+    FixedCols = 0
+    Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goRangeSelect, goEditing, goRowSelect, goSmoothScroll]
+    RowCount = 2
+    TabOrder = 2
+    OnBeforeSelection = sg_viaBeforeSelection
+    OnDblClick = sg_viaDblClick
+    OnKeyDown = sg_viaKeyDown
+    OnSetEditText = sg_viaSetEditText
+    ColWidths = (
+      94
+      86
+      177
+      334
+      87
+      150
+    )
+    Cells = (
+      8
+      0
+      0
+      'SATELLITE'
+      0
+      1
+      'KNACKSAT-2'
+      1
+      0
+      'NORAD ID'
+      2
+      0
+      'VIA'
+      3
+      0
+      'SATELLITE DESCRIPTION'
+      3
+      1
+      'Satellite Knacksat2'
+      4
+      0
+      'ADDED VIA'
+      5
+      0
+      'AMSAT NAME'
+    )
+  end
+  object bt_add: TButton
+    Left = 520
+    Height = 25
+    Hint = 'Adds a VIA entry'
+    Top = 208
+    Width = 75
+    Caption = 'ADD SAT'
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 3
+    OnClick = bt_addClick
+  end
+  object bt_delete: TButton
+    Left = 48
+    Height = 25
+    Hint = 'Delete selected VIA entry'
+    Top = 208
+    Width = 88
+    Caption = 'DELETE SAT'
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 4
+    OnClick = bt_deleteClick
+  end
+  object bt_up: TButton
+    Left = 680
+    Height = 25
+    Hint = 'Moves UP current VIA'
+    Top = 208
+    Width = 48
+    Caption = 'UP'
+    Enabled = False
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 5
+    OnClick = bt_upClick
+  end
+  object bt_down: TButton
+    Left = 616
+    Height = 25
+    Hint = 'Moves DOWN current VIA'
+    Top = 208
+    Width = 48
+    Caption = 'DOWN'
+    Enabled = False
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 6
+    OnClick = bt_downClick
+  end
+  object bt_fill: TButton
+    Left = 152
+    Height = 25
+    Hint = 'Fills the VIA of all the tx grid lines'
+    Top = 208
+    Width = 115
+    Caption = 'FILL TX GRID VIA'
+    Enabled = False
+    ModalResult = 8
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 7
+    OnClick = bt_fillClick
+  end
+end

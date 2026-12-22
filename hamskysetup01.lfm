@@ -1,0 +1,711 @@
+object f_setup: Tf_setup
+  Left = 468
+  Height = 353
+  Top = 415
+  Width = 730
+  BorderIcons = [biSystemMenu]
+  BorderStyle = bsSingle
+  Caption = 'Ham Sky Term Setup'
+  ClientHeight = 353
+  ClientWidth = 730
+  Icon.Data = {
+    BE0C00000000010001002020000001001800A80C000016000000280000002000
+    0000400000000100180000000000000C00006400000064000000000000000000
+    000005B4F901B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA
+    01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3
+    FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA01B3FA07
+    B4F902B3FA566D4E8546007E4B017E4B017E4B017E4B017E4B017E4B017E4B01
+    7E4B017E4B017E4B017E4B017E4B017E4B017E4B017E4B017E4B017E4B017E4B
+    017E4B017E4B017E4B017E4B017E4B017E4B017E4B017E4B018645004D745B02
+    B3FA02B3FA7254178843007E4B007E4B007E4B007E4B007E4B007E4B007E4B00
+    7E4B007E4B007E4B007E4B007E4B007E4B007E4B007E4B007E4B007E4B007E4B
+    007E4B007E4B007E4B007E4B007E4B007E4B007E4B007E4B008942006A5B2702
+    B3FA02B3FA6E5820814800000000000000000000000000000000000000000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000000000000000000000000000000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000000000000000000000000000000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E58208148000000000000000000007A510A7C520A7C520A7A510A
+    0000000000000000000000007A510A7B51097C52077C51067C51067C51067C51
+    067C51067C52087B51097A510B000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000774D06683A004519004617006C3E00
+    784E06000000000000774E076B3D004217004115003F13003F13003F13003F13
+    003F13004419004C1E00714400000000000000000000000000834700665F3002
+    B3FA02B3FA6E58208148000000000000007348007B561EFFFFFFFFFFFF613D0D
+    693B00784E06000000744900744E15FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+    FFFFFFFFFFFFFFF6FDFF633400794F0A000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000734700A08655FFFFFFFFFFFFFFFFFF
+    5E3A08693B00784E067449009B7E4DFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+    FFFFFFFFFFFFFFFFFFFF623200794F0A000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000744A02603000DBD5C4FFFFFFFFFFFF
+    FFFFFF5E3908693B00744900643400B4A07DC7B599C5B596C5B596C5B396C5B5
+    96C5B596C9B99D8D7038693B00784F0A000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000784F0A7044005C2B00D4CDBBFFFFFF
+    FFFFFFFFFFFF5F3A096A3B007347006C3F006535006333006333006333006333
+    006333006738006E4200764B05000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000000000784F0A7044005D2E00DFD9CB
+    FFFFFFFFFFFFFFFFFF5931006A3B00784E070000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000000000000000784F0A6F43005D2D00
+    DED7C6FFFFFFFFFFFFFFFFFF6640097044000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E582081480000000000000000000000000000000079500A6C3D00
+    3D0700E4E2E0FFFFFFFFFFFFD9D2BF6D3F000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000000000000000000000754900562600
+    98816BFFFFFFFFFFFFFFFFFF92743D6D40000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000000000000000754A00562400A79583
+    FFFFFFFFFFFFFFFFFF8D6E36643500754B040000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000000000744900552400A59382FFFFFF
+    FFFFFFFFFFFF8D6E36643400754A030000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000764B045A2A00A99787FFFFFFFFFFFF
+    FFFFFF8D6E36643400754A030000000000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000734700917442FFFFFFFFFFFFFFFFFF
+    8C6D35643400754A030000000000000000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E582081480000000000000072470092743EFFFFFFFFFFFF977A47
+    643400754A030000000000000000000000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000754B046536008A662C7F5A19653600
+    744A030000000000000000000000000000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000000000764C05744901744901764D06
+    0000000000000000000000000000000000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5820814800000000000000000000000000000000000000000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834700665F3002
+    B3FA02B3FA6E5920824900000000000000000000000000000000000000000000
+    0000000000000000000000000000000000000000000000000000000000000000
+    00000000000000000000000000000000000000000000000000834800665F3002
+    B3FA02B3FA744D0A9242008A49008A49008A49008A49008A49008A49008A4900
+    8A49008A49008A49008A49008A49008A49008A49008A49008A49008A49008A49
+    008A49008A49008A49008A49008A49008A49008A49008A49009340006C541B02
+    B3FA02B3FA286F803F47343A4C403A4C403A4C403A4C403A4C403A4C403A4C40
+    3A4C403A4C403A4C403A4C403A4C403A4C403A4C403A4C403A4C403A4C403A4C
+    403A4C403A4C403A4C403A4C403A4C403A4C403A4C403A4C4040463225768C02
+    B3FA02B3FA00C6FF00D2FF00D7FF00D7FF00D7FF00D7FF00D7FF00D7FF00D7FF
+    00D7FF00D7FF00D7FF00D7FF00D7FF00D7FF00D7FF00D4FF00D1FF00CDFF00CB
+    FF00CBFF00CAFF00CAFF00CAFF00CCFF00CCFF00CFFF00CFFF00CCFF00C0FF02
+    B3FA02B3FA08ABEB1596C3119CCF119CCF119CCF119CCF119CCF119CCF119CCF
+    119CCF119CCF119CCF119CCF119CCF119CCF119CCF1794C004B1F500BBFF01B3
+    FA00B1FA00AEFB40C3F700ADFF10B1E916B1E100C6FF148BEC00BEFD00B8FB02
+    B3FA02B3FA5F2B00880000830000830000830000830000830000830000830000
+    8300008300008300008300008300008300008300008900004D422200BBFF01B3
+    FA00B1FA4BC6F5FFFFEA00AFFFB5A21AC8A00100C8FF7600AC216FE300B8FB02
+    B3FA02B3FA00C5FF00CBFF00D0FF00D0FF00D0FF00D0FF00D0FF00D0FF00D0FF
+    00D0FF00D0FF00D0FF00D0FF00D0FF00D0FF00D0FF00CAFF00C6FF00BAFF00B3
+    FA00B1FA00ABFB00ADF900AEFF00B5FF00B5FF00C2FF00C0FE00C6FF00B7FB02
+    B3FA0CB6F902B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA
+    02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3
+    FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA02B3FA10
+    B7F90000000000000000000000001FFFFFF81FFFFFF81FFFFFF81C3C00781818
+    0078180800381800003818000038180000781C00FFF81E00FFF81F00FFF81F00
+    FFF81E00FFF81C01FFF81803FFF81807FFF8180FFFF8181FFFF81C3FFFF81FFF
+    FFF81FFFFFF80000000000000000000000000000000000000000000000000000
+    0000
+  }
+  Position = poMainFormCenter
+  LCLVersion = '4.8.0.0'
+  OnActivate = FormActivate
+  OnClose = FormClose
+  OnCreate = FormCreate
+  OnShow = FormShow
+  object pc_1: TPageControl
+    Left = 0
+    Height = 353
+    Top = 0
+    Width = 730
+    ActivePage = TabSheet3
+    Align = alClient
+    TabIndex = 2
+    TabOrder = 0
+    OnChange = pc_1Change
+    object TabSheet1: TTabSheet
+      Caption = 'My station'
+      ClientHeight = 325
+      ClientWidth = 722
+      object GroupBox1: TGroupBox
+        Left = 0
+        Height = 65
+        Top = 0
+        Width = 136
+        Caption = 'My callsign'
+        ClientHeight = 45
+        ClientWidth = 132
+        TabOrder = 0
+        object e_mycall: TEdit
+          Left = 32
+          Height = 23
+          Top = 8
+          Width = 80
+          Alignment = taCenter
+          CharCase = ecUppercase
+          TabOrder = 0
+          Text = 'NOCALL'
+          OnChange = e_mycallChange
+        end
+      end
+      object GroupBox2: TGroupBox
+        Left = 144
+        Height = 325
+        Hint = 'Use the mouse wheel to zoom in and zoom out the map;'#13#10'Click and move the map searching your location;'#13#10'When you find your exact position, click pressing the SHIFT key.'
+        Top = 0
+        Width = 578
+        Align = alRight
+        Caption = 'My Position'
+        ClientHeight = 305
+        ClientWidth = 574
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 1
+        object Map1: TMapView
+          Left = 0
+          Height = 265
+          Top = 40
+          Width = 574
+          Align = alBottom
+          DownloadEngine = Map1.BuiltInDLE
+          DrawingEngine = Map1.BuiltInDE
+          Layers = <>
+          MapProvider = 'OpenStreetMap Standard'
+          POITextBgOpacity = 0.550000011920929
+          TabOrder = 0
+          OnDrawGpsPoint = Map1DrawGpsPoint
+          OnMouseDown = Map1MouseDown
+          OnMouseMove = Map1MouseMove
+        end
+        object e_lat: TEdit
+          Left = 72
+          Height = 23
+          Top = 0
+          Width = 104
+          Alignment = taRightJustify
+          ReadOnly = True
+          TabOrder = 1
+          Text = '0'
+        end
+        object Label5: TLabel
+          Left = 8
+          Height = 15
+          Top = 8
+          Width = 43
+          Caption = 'Latitude'
+        end
+        object e_lon: TEdit
+          Left = 256
+          Height = 23
+          Top = 0
+          Width = 104
+          Alignment = taRightJustify
+          ReadOnly = True
+          TabOrder = 2
+          Text = '0'
+        end
+        object Label6: TLabel
+          Left = 184
+          Height = 15
+          Top = 8
+          Width = 54
+          Caption = 'Longitude'
+        end
+        object l_lat: TLabel
+          Left = 368
+          Height = 15
+          Top = 10
+          Width = 96
+          Alignment = taRightJustify
+          AutoSize = False
+          Caption = '0'
+        end
+        object l_lon: TLabel
+          Left = 472
+          Height = 15
+          Top = 10
+          Width = 96
+          Alignment = taRightJustify
+          AutoSize = False
+          Caption = '0'
+        end
+      end
+      object GroupBox8: TGroupBox
+        Left = 0
+        Height = 64
+        Top = 72
+        Width = 136
+        Caption = 'Primary Symbol '
+        ClientHeight = 44
+        ClientWidth = 132
+        TabOrder = 2
+        object e_primarysymbol: TEdit
+          Left = 48
+          Height = 23
+          Top = 0
+          Width = 32
+          Alignment = taCenter
+          TabOrder = 0
+          Text = '-'
+          OnChange = e_primarysymbolChange
+          OnEditingDone = e_primarysymbolEditingDone
+        end
+      end
+      object GroupBox10: TGroupBox
+        Left = 0
+        Height = 92
+        Hint = 'Maidenhead locator (4 or 6 characters, e.g. JN45 or JN45ab)'#13#10'It is the grid square sent with the AMSAT status reports'
+        Top = 144
+        Width = 136
+        Caption = 'My locator'
+        ClientHeight = 72
+        ClientWidth = 132
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 3
+        object e_locator: TEdit
+          Left = 16
+          Height = 23
+          Top = 4
+          Width = 100
+          Alignment = taCenter
+          MaxLength = 6
+          TabOrder = 0
+          OnChange = e_locatorChange
+          OnExit = e_locatorExit
+        end
+        object bt_locator: TButton
+          Left = 8
+          Height = 25
+          Hint = 'Calculates the locator (6 characters) from Latitude and Longitude'
+          Top = 36
+          Width = 116
+          Caption = 'From position'
+          ParentShowHint = False
+          ShowHint = True
+          TabOrder = 1
+          OnClick = bt_locatorClick
+        end
+      end
+    end
+    object TabSheet2: TTabSheet
+      Caption = 'Kiss SERVER'
+      ClientHeight = 325
+      ClientWidth = 722
+      object cb_rxport: TCheckBox
+        Left = 448
+        Height = 19
+        Hint = 'Activate secondaty KISS server ONLY FOR RX PACKETS'
+        Top = 80
+        Width = 171
+        BidiMode = bdRightToLeft
+        Caption = 'Spare Only RX server enabled'
+        ParentShowHint = False
+        ParentBidiMode = False
+        ShowHint = True
+        TabOrder = 0
+        OnChange = cb_rxportChange
+      end
+      object e_serverkiss: TEdit
+        Left = 232
+        Height = 23
+        Top = 32
+        Width = 96
+        TabOrder = 1
+        Text = '127.0.0.1'
+        OnExit = e_serverkissExit
+      end
+      object e_port: TEdit
+        Left = 368
+        Height = 23
+        Top = 32
+        Width = 56
+        Alignment = taRightJustify
+        NumbersOnly = True
+        TabOrder = 2
+        Text = '8100'
+        OnExit = e_portExit
+      end
+      object e_port_rx: TEdit
+        Left = 368
+        Height = 23
+        Hint = 'Port for secondary KISS server'
+        Top = 80
+        Width = 56
+        Alignment = taRightJustify
+        NumbersOnly = True
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 3
+        Text = '8101'
+        OnExit = e_port_rxExit
+      end
+      object e_serverkiss_rx: TEdit
+        Left = 232
+        Height = 23
+        Top = 80
+        Width = 96
+        TabOrder = 4
+        Text = '127.0.0.1'
+        OnExit = e_serverkiss_rxExit
+      end
+      object Label1: TLabel
+        Left = 256
+        Height = 15
+        Top = 8
+        Width = 42
+        Caption = 'Address'
+      end
+      object Label2: TLabel
+        Left = 384
+        Height = 15
+        Top = 8
+        Width = 22
+        Caption = 'Port'
+      end
+      object Label3: TLabel
+        Left = 151
+        Height = 15
+        Top = 40
+        Width = 61
+        Caption = 'Main server'
+      end
+      object Label4: TLabel
+        Left = 104
+        Height = 15
+        Top = 84
+        Width = 108
+        Caption = 'Spare Only RX server'
+      end
+    end
+    object TabSheet3: TTabSheet
+      Caption = 'SatNOGS Update'
+      ClientHeight = 325
+      ClientWidth = 722
+      object GroupBox3: TGroupBox
+        Left = 0
+        Height = 161
+        Top = 164
+        Width = 722
+        Align = alBottom
+        Caption = 'Log'
+        ClientHeight = 141
+        ClientWidth = 718
+        TabOrder = 0
+        object Memo1: TMemo
+          Left = 0
+          Height = 141
+          Top = 0
+          Width = 718
+          Align = alClient
+          ScrollBars = ssAutoBoth
+          TabOrder = 0
+          WordWrap = False
+        end
+      end
+      object GroupBox4: TGroupBox
+        Left = 0
+        Height = 57
+        Top = 0
+        Width = 717
+        Caption = 'URL'
+        ClientHeight = 37
+        ClientWidth = 713
+        TabOrder = 1
+        object e_satnogsurl: TEdit
+          Left = 8
+          Height = 23
+          Top = 0
+          Width = 704
+          TabOrder = 0
+          Text = 'https://db-dev.satnogs.org/api/telemetry/'
+          OnChange = e_satnogsurlChange
+        end
+      end
+      object GroupBox5: TGroupBox
+        Left = 192
+        Height = 57
+        Top = 104
+        Width = 528
+        Caption = 'Frame'
+        ClientHeight = 37
+        ClientWidth = 524
+        TabOrder = 2
+        object e_satframe: TEdit
+          Left = 8
+          Height = 23
+          Top = 0
+          Width = 512
+          TabOrder = 0
+          Text = '86a240404040'
+          OnChange = e_satframeChange
+        end
+      end
+      object Button1: TButton
+        Left = 664
+        Height = 25
+        Top = 74
+        Width = 52
+        Caption = 'TEST'
+        TabOrder = 3
+        OnClick = Button1Click
+      end
+      object rg_satnogs_mode: TRadioGroup
+        Left = 192
+        Height = 46
+        Hint = 'Manual: the frames wait in the window "SatNOGS frames" (menu Options) until you press SEND.'#13#10'Automatic: each frame is sent as soon as it is received.'
+        Top = 57
+        Width = 464
+        AutoFill = True
+        Caption = 'How frames are sent'
+        ChildSizing.LeftRightSpacing = 6
+        ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+        ChildSizing.EnlargeVertical = crsHomogenousChildResize
+        ChildSizing.ShrinkHorizontal = crsScaleChilds
+        ChildSizing.ShrinkVertical = crsScaleChilds
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ChildSizing.ControlsPerLine = 2
+        Columns = 2
+        ItemIndex = 0
+        Items.Strings = (
+          'Manual: wait for SEND'
+          'Automatic: when received'
+        )
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 5
+        OnClick = rg_satnogs_modeClick
+      end
+      object GroupBox6: TGroupBox
+        Left = 0
+        Height = 105
+        Top = 56
+        Width = 184
+        Caption = 'Enable'
+        ClientHeight = 85
+        ClientWidth = 180
+        TabOrder = 4
+        object cb_satnogs_via: TCheckBox
+          Left = 8
+          Height = 19
+          Hint = 'Update SATNOGS when received a packet digipeated by the sat'
+          Top = 0
+          Width = 158
+          Caption = 'On digipeated via received'
+          ParentShowHint = False
+          ShowHint = True
+          TabOrder = 0
+          OnChange = cb_satnogs_viaChange
+        end
+        object cb_satnogs_src: TCheckBox
+          Left = 8
+          Height = 19
+          Hint = 'Updates SATNOGS when received packet with satellite source call'
+          Top = 32
+          Width = 145
+          Caption = 'On source field received'
+          ParentShowHint = False
+          ShowHint = True
+          TabOrder = 1
+          OnChange = cb_satnogs_srcChange
+        end
+        object cb_satnogs_tx: TCheckBox
+          Left = 8
+          Height = 19
+          Hint = 'Update Satnogs when transmitted a packet toward a satellite'
+          Top = 64
+          Width = 109
+          Caption = 'On TX toward sat'
+          ParentShowHint = False
+          ShowHint = True
+          TabOrder = 2
+          OnChange = cb_satnogs_txChange
+        end
+      end
+    end
+    object TabSheet4: TTabSheet
+      Caption = 'Other Stuff'
+      ClientHeight = 325
+      ClientWidth = 722
+      object GroupBox7: TGroupBox
+        Left = 0
+        Height = 72
+        Top = 0
+        Width = 185
+        Caption = 'Heard item duration (seconds)'
+        ClientHeight = 52
+        ClientWidth = 181
+        TabOrder = 0
+        object e_heard_dur: TEdit
+          Left = 56
+          Height = 23
+          Top = 8
+          Width = 64
+          Alignment = taRightJustify
+          TabOrder = 0
+          Text = '120'
+          OnChange = e_heard_durChange
+          OnExit = e_heard_durExit
+        end
+      end
+    end
+    object TabSheet5: TTabSheet
+      Caption = 'AMSAT status'
+      ClientHeight = 325
+      ClientWidth = 722
+      object cb_amsat_on: TCheckBox
+        Left = 16
+        Height = 19
+        Hint = 'Enables the reports to status.amsat.org'
+        Top = 12
+        Width = 300
+        Caption = 'Enable reports to status.amsat.org'
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 0
+        OnChange = amsatChange
+      end
+      object cb_amsat_send: TCheckBox
+        Left = 340
+        Height = 19
+        Hint = 'Automatic mode only: each prepared report is saved and sent to AMSAT at once, without pressing SEND'
+        Top = 12
+        Width = 364
+        Caption = 'Send automatic reports immediately'
+        ParentShowHint = False
+        ShowHint = True
+        TabOrder = 4
+        OnChange = amsatChange
+      end
+      object rg_amsat_mode: TRadioGroup
+        Left = 16
+        Height = 80
+        Top = 44
+        Width = 688
+        AutoFill = True
+        Caption = 'How reports are prepared (you press SEND, unless "Send automatic reports immediately" is checked)'
+        ChildSizing.LeftRightSpacing = 6
+        ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+        ChildSizing.EnlargeVertical = crsHomogenousChildResize
+        ChildSizing.ShrinkHorizontal = crsScaleChilds
+        ChildSizing.ShrinkVertical = crsScaleChilds
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ChildSizing.ControlsPerLine = 1
+        ItemIndex = 0
+        Items.Strings = (
+          'Manual: you write each report'
+          'Automatic: a report is prepared when a satellite is heard, one for each pass'
+        )
+        TabOrder = 1
+        OnClick = amsatChange
+      end
+      object GroupBox9: TGroupBox
+        Left = 16
+        Height = 56
+        Top = 132
+        Width = 440
+        Caption = 'Your e-mail (AMSAT asks for a contact, it is sent with each report)'
+        ClientHeight = 36
+        ClientWidth = 436
+        TabOrder = 2
+        object e_amsat_mail: TEdit
+          Left = 8
+          Height = 23
+          Top = 4
+          Width = 416
+          TabOrder = 0
+          OnChange = amsatChange
+        end
+      end
+      object rg_amsat_grid: TRadioGroup
+        Left = 472
+        Height = 56
+        Top = 132
+        Width = 232
+        AutoFill = True
+        Caption = 'Grid square length'
+        ChildSizing.LeftRightSpacing = 6
+        ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+        ChildSizing.EnlargeVertical = crsHomogenousChildResize
+        ChildSizing.ShrinkHorizontal = crsScaleChilds
+        ChildSizing.ShrinkVertical = crsScaleChilds
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ChildSizing.ControlsPerLine = 2
+        Columns = 2
+        ItemIndex = 1
+        Items.Strings = (
+          '4'
+          '6'
+        )
+        TabOrder = 3
+        OnClick = amsatChange
+      end
+      object l_amsat_grid: TLabel
+        Left = 16
+        Height = 15
+        Top = 204
+        Width = 66
+        Caption = 'Grid square:'
+      end
+      object l_amsat_info: TLabel
+        Left = 16
+        Height = 80
+        Top = 232
+        Width = 688
+        AutoSize = False
+        Caption = 'The satellite names expected by AMSAT are in the column AMSAT NAME of the satellite list (menu Options). Satellites without this name are never reported. Reports are in the menu Options, AMSAT status reports.'
+        WordWrap = True
+      end
+    end
+  end
+  object il1: TImageList
+    Height = 32
+    Width = 32
+    Left = 560
+    Top = 65528
+    Bitmap = {
+      4C7A0100000020000000200000006A0400000000000078DABDD67B4C13770007
+      704A45C9447C4D07B238061BB2F21833BC32B05D29CF6ED8285084A1AC3CE4D9
+      3118689157CBA09402AE0A4BB689038D6E6C8B8FA0CC8D5913652EFEE1321170
+      926DCE3125B16AD8C8B20417F9EE7ED7B5147B855A1A2FF926F7BB5E7E9FEFEF
+      AE77AD8383ED9BFBAAD5DBD7AF759339B258CE0E4F78F3747357C4483E427CA9
+      16813EFEDF2CB403CBC1C171A36FD84064A8441719699230892ED43F6AD889BD
+      68A5892D8FCDF90442D93D2494DD41C2AE4B0BEEC076642FE3F3E448C80412CA
+      4D920D0862BBB17CA9CB2BFFDB7546BB645C1F3B7460B158ECB000FE75FEA60A
+      F0A34DC2AB40C446916EB193D31ACAAE35B505A23608A20B112FBD69970E4B9C
+      16BB276D53E39D7DC0DBEF03792A2025EB0BB2761E65573F6A67ED3A82D2F6AB
+      888E95DAA503F177E4A8A1FE12740A5BF5FECB5E2FF631D90D6700E559D8AD83
+      A95FF9B17EFDA2641566D99B5B69BBB11F68BF06745C079A2FD8A783C137D849
+      1907E6B40FDD063ED5011F8CDAA703F1B752F7DF5AFBF824D04BE5B3BBF6E940
+      7C51B29AC16E31B38FFD058C3D00261F02A7ECD481F8FCD018AB6C926FFF06B4
+      544E4CEAC7163BBC6B5D07EA19ABA1EDCAF96D4BB1B5036557CD6577DF9ADF36
+      EDC0F85C58E8309F4DE6EAFC5DBF7E6B42BA768C5AD761A9B3B38F405CCF6CFF
+      A49F63A1D177189CD5214E7A061E4FAF295CC466BBBE1A2CFC23BE6004824435
+      5232AA507F7A66DDF64AC3D7407A6E33785CC9547CD1AFE0C794FFBBC2C52582
+      5CFFA796387BFBAEF73CECF98C7B65FA4E3554E701CDE03F901DD66277573F63
+      E4277F34CE4DF62D9D273BA4A5E722D7207D670BD6AE5829E23CE7D5B3DA75B9
+      90E9F923BE7A00C8D9D306AEB813DCBC13E6C93D0E6E543194DA1B547EA3F6A5
+      FA634CE78A0FD273350FE87DCA5837D7F36FF0334BE4E00A65E0A6D69B274581
+      4D116950F40E4271EA2ABD4F8E715315E6E70A2BB1A3A4CE26FFD68D2BB87F6F
+      9C8EA6498991C11F8CE3AE7695D17FFDA5F790EA33C098940D676DF627276E83
+      7ABDD2F950B31F636363C671CFC10EA3BF35B01379BC29E4473D304B56F01D9B
+      7D55CD1EB43634D2C9126F836277A5715CF066DA2CBF48388D8BD477FCF28599
+      A84B81ECF0BBB65FFF9BD7707F62828EA6598D91E161E3B8ABA3D5CCBF44FD17
+      B97271262D650BF31FE7FA4B044348E51D4551E2348A13618CCD7E693D5455E5
+      6855D4D0C94A4986A2A2CC382E481743717A88F6B7041EC01B21C5108587203B
+      6ED4667FD532D7D70CFEBEA129B45DFED362F65221EF1E839F1B3B868CA8FE59
+      36934F197C26DBDBC343B93D3F0006DFF4DD995BADA18E57D0A9FEFCFB599F19
+      7C72FF1FB5997C62BCE0F1ACCA64CD82205FEFBE8CFC80874D5F7118FDB9F2B8
+      3E31A80ED3411BBCFB88BD798BBF6EEF771C9018FCA673C0FE11EB223F69852F
+      AD439376C62756DB790EE2A2FD75D1519CD1FA637E68ECE5A0F6A81FC499B590
+      758F5B9D22E5398802DB9019FC33DE0AF9C52C194183484AABA0CF1567D6A1E6
+      88DEAAEBF103379C334AFDF6793DEFB6AEC1CBDDA3E5498698C4FE0FBB5BA2AF
+    }
+  end
+end

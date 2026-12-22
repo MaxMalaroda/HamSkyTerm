@@ -1,0 +1,204 @@
+object form_macro: Tform_macro
+  Left = 704
+  Height = 436
+  Top = 246
+  Width = 796
+  Caption = 'Macro message management'
+  ClientHeight = 436
+  ClientWidth = 796
+  LCLVersion = '4.8.0.0'
+  OnShow = FormShow
+  object GroupBox1: TGroupBox
+    Left = 0
+    Height = 200
+    Top = 0
+    Width = 796
+    Align = alTop
+    Caption = 'CALL'
+    ClientHeight = 180
+    ClientWidth = 792
+    TabOrder = 0
+    object sg_macro_call: TStringGrid
+      Left = 0
+      Height = 144
+      Top = 0
+      Width = 792
+      Align = alTop
+      ColCount = 4
+      Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goRangeSelect, goColSizing, goEditing, goRowSelect, goSmoothScroll]
+      RowCount = 1
+      TabOrder = 0
+      OnKeyDown = sg_macro_callKeyDown
+      OnSetEditText = sg_macro_callSetEditText
+      ColWidths = (
+        33
+        69
+        443
+        222
+      )
+      Cells = (
+        4
+        0
+        0
+        'Step'
+        1
+        0
+        'Destination'
+        2
+        0
+        'Message'
+        3
+        0
+        'Expected answer'
+      )
+    end
+    object bt_call_add: TButton
+      Left = 312
+      Height = 25
+      Top = 152
+      Width = 32
+      Caption = '+'
+      TabOrder = 1
+      OnClick = bt_call_addClick
+    end
+    object bt_call_delete: TButton
+      Left = 368
+      Height = 25
+      Top = 152
+      Width = 32
+      Caption = '-'
+      TabOrder = 2
+      OnClick = bt_call_deleteClick
+    end
+    object bt_call_up: TButton
+      Left = 224
+      Height = 25
+      Top = 152
+      Width = 56
+      Caption = 'UP'
+      TabOrder = 3
+      Visible = False
+    end
+    object bt_call_down: TButton
+      Left = 440
+      Height = 25
+      Top = 152
+      Width = 56
+      Caption = 'DOWN'
+      TabOrder = 4
+      Visible = False
+    end
+  end
+  object GroupBox2: TGroupBox
+    Left = 0
+    Height = 200
+    Top = 200
+    Width = 796
+    Align = alClient
+    Caption = 'ANSWER'
+    ClientHeight = 180
+    ClientWidth = 792
+    TabOrder = 1
+    object sg_macro_answer: TStringGrid
+      Left = 0
+      Height = 144
+      Top = 0
+      Width = 792
+      Align = alTop
+      ColCount = 4
+      Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goRangeSelect, goColSizing, goEditing, goRowSelect, goSmoothScroll]
+      RowCount = 1
+      TabOrder = 0
+      OnKeyDown = sg_macro_answerKeyDown
+      OnSetEditText = sg_macro_answerSetEditText
+      ColWidths = (
+        33
+        69
+        443
+        222
+      )
+      Cells = (
+        4
+        0
+        0
+        'Step'
+        1
+        0
+        'Destination'
+        2
+        0
+        'Message'
+        3
+        0
+        'Expected answer'
+      )
+    end
+    object bt_answer_up: TButton
+      Left = 224
+      Height = 25
+      Top = 152
+      Width = 56
+      Caption = 'UP'
+      TabOrder = 1
+      Visible = False
+    end
+    object bt_answer_add: TButton
+      Left = 312
+      Height = 25
+      Top = 152
+      Width = 32
+      Caption = '+'
+      TabOrder = 2
+      OnClick = bt_answer_addClick
+    end
+    object bt_answer_delete: TButton
+      Left = 368
+      Height = 25
+      Top = 153
+      Width = 32
+      Caption = '-'
+      TabOrder = 3
+      OnClick = bt_answer_deleteClick
+    end
+    object bt_answer_down: TButton
+      Left = 440
+      Height = 25
+      Top = 153
+      Width = 56
+      Caption = 'DOWN'
+      TabOrder = 4
+      Visible = False
+    end
+  end
+  object Panel1: TPanel
+    Left = 0
+    Height = 36
+    Top = 400
+    Width = 796
+    Align = alBottom
+    ClientHeight = 36
+    ClientWidth = 796
+    TabOrder = 2
+    object bt_ok: TBitBtn
+      Left = 434
+      Height = 30
+      Top = 0
+      Width = 75
+      Default = True
+      DefaultCaption = True
+      Kind = bkOK
+      TabOrder = 0
+      OnClick = bt_okClick
+    end
+    object bt_ignore: TBitBtn
+      Left = 280
+      Height = 30
+      Top = 0
+      Width = 75
+      DefaultCaption = True
+      Kind = bkIgnore
+      ModalResult = 5
+      TabOrder = 1
+    end
+  end
+end

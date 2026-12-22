@@ -1,0 +1,131 @@
+object Form_Satnogs: TForm_Satnogs
+  Left = 320
+  Height = 400
+  Top = 220
+  Width = 860
+  Caption = 'SatNOGS frames'
+  ClientHeight = 400
+  ClientWidth = 860
+  Constraints.MinHeight = 250
+  Constraints.MinWidth = 800
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnShow = FormShow
+  Position = poMainFormCenter
+  object sg_frames: TStringGrid
+    Left = 0
+    Height = 334
+    Top = 0
+    Width = 860
+    Align = alClient
+    ColCount = 6
+    FixedCols = 0
+    Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goColSizing, goRowSelect, goSmoothScroll]
+    RowCount = 1
+    TabOrder = 0
+    OnSelection = sg_framesSelection
+    ColWidths = (
+      80
+      100
+      70
+      145
+      260
+      400
+    )
+    Cells = (
+      6
+      0
+      0
+      'STATUS'
+      1
+      0
+      'SATELLITE'
+      2
+      0
+      'NORAD ID'
+      3
+      0
+      'TIME UTC'
+      4
+      0
+      'FRAME'
+      5
+      0
+      'NOTE'
+    )
+  end
+  object Panel1: TPanel
+    Left = 0
+    Height = 66
+    Top = 334
+    Width = 860
+    Align = alBottom
+    BevelOuter = bvNone
+    ClientHeight = 66
+    ClientWidth = 860
+    TabOrder = 1
+    object l_server: TLabel
+      Left = 8
+      Height = 15
+      Top = 8
+      Width = 40
+      Caption = 'Server:'
+      ParentFont = False
+    end
+    object l_mode: TLabel
+      Left = 200
+      Height = 15
+      Top = 8
+      Width = 40
+      Caption = 'Manual'
+    end
+    object bt_sendall: TButton
+      Left = 8
+      Height = 25
+      Hint = 'Sends all the frames with status READY'
+      Top = 32
+      Width = 190
+      Caption = 'SEND ALL READY'
+      OnClick = bt_sendallClick
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 0
+    end
+    object bt_sendone: TButton
+      Left = 208
+      Height = 25
+      Hint = 'Sends only the selected frame'
+      Top = 32
+      Width = 120
+      Caption = 'SEND'
+      OnClick = bt_sendoneClick
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 1
+    end
+    object bt_discard: TButton
+      Left = 368
+      Height = 25
+      Hint = 'Deletes the selected frame from the list, nothing is deleted on the server'
+      Top = 32
+      Width = 120
+      Caption = 'DISCARD'
+      OnClick = bt_discardClick
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 2
+    end
+    object bt_discardall: TButton
+      Left = 498
+      Height = 25
+      Hint = 'Empties the list, except the frames on their way to the server'
+      Top = 32
+      Width = 120
+      Caption = 'DISCARD ALL'
+      OnClick = bt_discardallClick
+      ParentShowHint = False
+      ShowHint = True
+      TabOrder = 3
+    end
+  end
+end

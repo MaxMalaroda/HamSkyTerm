@@ -1,0 +1,50 @@
+HAM SKY TERM 2.0 - CHECKLISTS
+
+A) LINUX BUILD AND TEST
+ 1. Copy the new files too: kissstream01.pas, netpost01.pas, amsatstatus01.pas,
+    amsatform01.pas/.lfm, satnogsform01.pas/.lfm. All names are lower case.
+ 2. Packages needed are the same as before: lnetvisual, lazMapViewerPkg, industrial.
+ 3. netpost01.pas, last lines ({$IFDEF UNIX}): adds OpenSSL 3 (libssl.so.3) to the
+    list searched by FPC 3.2.2. This block is never compiled on Windows: check that
+    it compiles, and that HTTPS works with your libssl.
+ 4. Threads: netpost01 uses a TThread. In hamskyterm.lpr "cthreads" must stay the
+    first unit for Linux.
+ 5. hamskyterm.xml: start, change a setting, close. The folder must contain
+    hamskyterm.xml and hamskyterm.xml.bak, and no hamskyterm.xml.new.
+ 6. Logs: ~/.config/hamskyterm/satnogs.log and amsat_status.log
+ 7. Look at the new windows with the Linux widgetset (position and width of texts):
+    Setup Panel > SatNOGS Update and AMSAT status, SatNOGS frames, AMSAT status
+    reports, Satellite list (new column AMSAT NAME).
+ 8. Modem: stop and start the KISS server. The light goes off, then on again, and
+    SEND is disabled in between. Do the same with the second modem.
+ 9. Close the program while a frame is WAITING with no Internet: it must close
+    within about 2 seconds, and the frame must be READY (or UNKNOWN) at restart.
+
+B) AMSAT, REAL PASS (nothing has ever been sent to status.amsat.org by the tests)
+ 1. Satellite list: copy AMSAT NAME exactly from https://status.amsat.org
+ 2. Setup Panel > My station: call, position and locator (press "From position",
+    or write it; it is red while not valid). AMSAT status: enable, Automatic,
+    your e-mail. Check the grid square shown: it is the locator, 4 or 6 chars.
+ 3. Check the computer clock. The report time is UTC.
+ 4. During the pass: the status line shows "AMSAT: automatic, 1 report ready".
+    More frames of the same pass must not add other reports.
+ 5. Options > AMSAT status reports: check name, type, time, call, grid. Press SEND.
+ 6. Expected: SENT - accepted. Then look at the AMSAT page.
+ 7. REJECTED: read the NOTE. "unknown_satellite" = the AMSAT NAME is not equal.
+ 8. Press ADD with the same satellite, type and time: it must be refused.
+ 9. Restart the program: the report must still be SENT, and nothing is sent again.
+10. Next pass with "Send automatic reports immediately" checked: the status line
+    shows "AMSAT: automatic, sent immediately". The report appears WAITING, then
+    SENT, without SEND. The log has "SEND (immediate)".
+11. Same option, e-mail empty: the report stays READY, NOTE "not sent: e-mail not
+    set". Write the e-mail and press SEND.
+12. Telemetry first, then a digipeated frame in the same pass: a second report
+    "Heard" is sent by itself (log: "correction" if in the same 15 minutes).
+
+C) SATNOGS, FIRST WITH THE TEST SERVER
+ 1. URL https://db-dev.satnogs.org/api/telemetry/ - the title must say TEST.
+ 2. Satellite list: delete the row MAXVALIER (VIA IV3ZXF, NORAD 25544 = ISS), it
+    would give your frames to the ISS.
+ 3. Enable the rules, leave Manual. After a pass open Options > SatNOGS frames and
+    press SEND for one frame, then SEND ALL READY.
+ 4. Change to the production URL only when the results are right.

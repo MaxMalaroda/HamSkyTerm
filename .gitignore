@@ -1,0 +1,36 @@
+# Files that are never uploaded to GitHub
+
+# Personal settings: callsign, position, locator, AMSAT e-mail, reports
+/hamskyterm.xml
+/hamskyterm.xml.bak
+/hamskyterm.xml.new
+
+# Lazarus build output and editor session files
+lib/
+backup/
+*.o
+*.ppu
+*.compiled
+*.lps
+*.bak
+
+# Programs and libraries (they go in a GitHub Release, not in the code)
+*.exe
+*.dll
+/hamskyterm
+/maptest
+
+# Map test project, not part of HAM Sky Term
+/maptest*
+
+# Recorded traffic and logs
+*.bin
+*.log
+
+# Release packages and documents written by others
+EXPORT/
+DOC/
+
+# Old copies of the manual and internal review pages
+docs/*_before_*
+docs/code_before_after.html
